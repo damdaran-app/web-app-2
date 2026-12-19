@@ -8,7 +8,8 @@ import {
   TelegramIcon,
 } from "@/assets/icons";
 import Link from "next/link";
-import FinalLogo from "../assets/photos/logo.jpg";
+// import FinalLogo from "../assets/photos/logo.jpg";
+import FinalLogo from "../assets/photos/placeholder.jpg";
 import { FC, useEffect, useState } from "react";
 import { GetDataResponse, TLandingReport } from "@/utils/types";
 import { getLandingReport } from "@/utils/services/api";
@@ -40,7 +41,7 @@ const Footer: FC<GetDataResponse<TLandingReport>> = ({ success }) => {
       "https://maps.app.goo.gl/TWg3bJPvCsDovpYx9",
     );
     // if (coordsResponse) {
-      setCoordsState(coordsResponse)
+    setCoordsState(coordsResponse)
     // }
   };
 
@@ -63,16 +64,17 @@ const Footer: FC<GetDataResponse<TLandingReport>> = ({ success }) => {
                 <div className="icons-control w-full flex items-center gap-4 max-sm:justify-center max-sm:mt-4">
                   <GemailIcon size={40} />
                   <TelMessageIcon size={40} />
-                  <Link href={"https://t.me/DamdaranGroup"} target="_blank">
+                  <Link href={"#"} target="_blank">
                     <TelegramIcon size={40} />
                   </Link>
                   <InstagramIcon size={40} />
                 </div>
               </div>
               <p className="w-[320px] text-white mt-6 leading-8 max-sm:w-auto max-sm:text-center">
-                ۲۷ سال در بازاری که هنوز سنتیست. دامداران اولین مرجع تخصصی گوشت
+                {/* ۲۷ سال در بازاری که هنوز سنتیست. دامداران اولین مرجع تخصصی گوشت
                 وارداتی منجمد در ایران است — با شفافیت کامل در منشأ، گرید و
-                کیفیت. برای مشتریانی که با علم انتخاب می‌کنند.
+                کیفیت. برای مشتریانی که با علم انتخاب می‌کنند. */}
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit deserunt unde quod, amet ipsa maiores repellat beatae omnis debitis molestias. Dolore aut accusantium error. A iste dolore assumenda corrupti sint!
               </p>
             </div>
 
@@ -85,24 +87,23 @@ const Footer: FC<GetDataResponse<TLandingReport>> = ({ success }) => {
                 <TelIcon size={25} />
                 <span className="text-white text-[14px]">
                   {" "}
-                  مدیریت : 09112510544{" "}
+                  مدیریت : 09385122109{" "}
                 </span>
               </button>
               <p className="text-[14px] text-white">
-                واحد فروش :09119513008-33377873-011 09112800689-09330390333
+                واحد فروش : 09385122109
               </p>
-              <button className="flex items-center gap-2 max-[455px]:justify-center">
+              <button className="flex text-right items-center gap-2 max-[455px]:justify-center">
                 <TelIcon size={25} />
                 <span className="text-white text-[14px]">
-                  مدیریت داخلی و مشاوره: 09112800689
+                  مدیریت داخلی و مشاوره: 09385122109
                 </span>
               </button>
               <h6 className="text-white text-[14px]">
                 ساعت کاری و پاسخگویی از شنبه تا پنجشنبه ساعت 7:30 تا 9 شب
               </h6>
               <h6 className="text-white text-[14px] w-full">
-                آدرس : مازندران ساری چهار راه شهر اشوب خیابان رازی رو به روی
-                رازی ۴
+                آدرس :
               </h6>
             </div>
             <div className="flex flex-col gap-y-4 max-[455px]:w-full max-[455px]:text-center">
@@ -110,11 +111,11 @@ const Footer: FC<GetDataResponse<TLandingReport>> = ({ success }) => {
                 ارتباط با ما در سوشال مدیا
               </h1>
               <Link
-                href={"https://t.me/DamdaranGroup"}
+                href={"#"}
                 className="text-white text-[14px]"
                 target="_blank"
               >
-                تلگرام: <span className="text-yellow">DamdaranGroup@</span>
+                تلگرام: <span className="text-yellow">TelegramChanel@</span>
               </Link>
               {/* <Link
                 href={"https://maps.app.goo.gl/NSpxWUEqxAeVZB4q6"}
@@ -131,7 +132,7 @@ const Footer: FC<GetDataResponse<TLandingReport>> = ({ success }) => {
               <h6 className="text-white text-[14px]"> مقالات </h6> */}
             </div>
             <div className="w-[200px] h-[200px] rounded-2xl overflow-hidden">
-              <Link href={"https://maps.app.goo.gl/NSpxWUEqxAeVZB4q6"} target="_blank">
+              <Link href={"#"} target="_blank">
                 <img
                   src={"/photos/google-map.png"}
                   alt=""

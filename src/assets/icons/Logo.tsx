@@ -1,6 +1,7 @@
 import Image from "next/image";
 import React, { ComponentPropsWithoutRef, FC } from "react";
-import LogoBgRed from "../../assets/photos/logoAsli.jpg"
+// import LogoBgRed from "../../assets/photos/logoAsli.jpg"
+import LogoBgRed from "../../assets/photos/placeholder.jpg"
 
 interface TProps extends ComponentPropsWithoutRef<"svg"> {
   size?: string;
@@ -16,7 +17,7 @@ const Logo: FC<TProps> = ({ mode, className }) => {
           alt=""
           width={200}
           height={20}
-          className="object-cover rounded-xl w-[115px]"
+          className="object-cover rounded-xl w-[115px] h-[40px]"
         />
       );
     case "dork":
@@ -26,7 +27,7 @@ const Logo: FC<TProps> = ({ mode, className }) => {
           alt=""
           width={200}
           height={20}
-          className="object-cover rounded-xl w-[115px]"
+          className="object-cover rounded-xl w-[115px] h-[40px]"
         />
       );
   }

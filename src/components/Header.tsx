@@ -112,7 +112,7 @@ const Header: FC<TProps> = ({ data, token }) => {
               >
                 <div className="w-full flex flex-col gap-3 items-center">
                   <p className="text-[22px] text-black mt-4 max-sm:text-lg">
-                    شماره تماس مشاوره : 09112800689
+                    شماره تماس مشاوره : 09385122109
                   </p>
                   {copyStatus ? (
                     <motion.button
